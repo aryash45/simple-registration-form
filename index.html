@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Registration Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="form-container">
+        <form action="#">
+            <h2>Create Account</h2>
+            
+            <div class="field">
+                <label for="full-name">Full Name</label>
+                <input type="text" id="full-name" required>
+            </div>
+
+            <div class="field">
+                <label for="user-email">Email Address</label>
+                <input type="email" id="user-email" required>
+            </div>
+
+            <div class="field">
+                <label for="pass">Password</label>
+                <input type="password" id="pass" required minlength="6">
+            </div>
+
+            <div class="field">
+                <label for="confirm-pass">Confirm Password</label>
+                <input type="password" id="confirm-pass" required>
+            </div>
+
+            <div class="terms">
+                <input type="checkbox" id="agree" required>
+                <label for="agree">I agree to the Terms & Conditions</label>
+            </div>
+
+            <button type="submit" class="signup-btn">Sign Up</button>
+        </form>
+    </div>
+
+</body>
+</html>
